@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+*,
+::after,
+::before{
+    box-sizing: border-box;
+}
+.p{
+    display: flex;
+    flex-direction: column;
+}
+main{
+    width: 100%;
+    min-height: 300px;
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    gap: 20px;
+}
+#input{
+    min-height: 20px;
+    padding: 10px 10px 10px 10px;
+}
+.button{
+    padding: 20px;
+}
