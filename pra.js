@@ -30,8 +30,8 @@ input.value = '';
 console.log(array)
 });
 
-localStorage.setItem('pa', JSON.stringify(array))
-JSON.parse(localStorage.getItem('pa'));
+localStorage.setItem('pad', JSON.stringify(array))
+JSON.parse(localStorage.getItem('pad'));
 
 display.textContent = array;
 
