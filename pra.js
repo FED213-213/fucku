@@ -4,6 +4,13 @@ const display = document.querySelector('.p')
 
 let array = JSON.parse(localStorage.getItem('pad'));
 
+if (JSON.parse(localStorage.getItem('pad')) === null ){
+array = [];
+}
+else{
+array = JSON.parse(localStorage.getItem('pad'))
+};
+
 localStorage.setItem('pad', JSON.stringify(array))
 
 
